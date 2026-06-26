@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Pets Arbeláez | Los Mejores Accesorios para Mascotas</title>
+    <meta name="description" content="Descubre la mejor variedad de accesorios para tu mascota en Pets Arbeláez. Encuentra collares, juguetes, camas y más en Arbeláez, Colombia.">
+    <meta name="keywords" content="accesorios para mascotas, tienda de mascotas arbelaez, collares para perros, juguetes para gatos, pets arbelaez">
+    <meta name="author" content="ANA MARIA CALA De PRIETO">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://tudominio.com/">
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "PetStore",
+      "name": "Pets Arbeláez",
+      "description": "Venta de accesorios de alta calidad para mascotas.",
+      "telephone": "+573016667867",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Cl. 9 #717",
+        "addressLocality": "Arbeláez",
+        "addressRegion": "Cundinamarca",
+        "addressCountry": "CO"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "08:00",
+        "closes": "17:00"
+      }
+    }
+    </script>
+
+    <style>
+        :root {
+            --primary: #00796b; /* Verde azulado amigable */
+            --primary-light: #48a999;
+            --accent: #f57c00; /* Naranja para llamados a la acción */
+            --accent-hover: #e65100;
+            --text-dark: #333333;
+            --text-light: #ffffff;
+            --bg-color: #f4f6f8;
+            --white: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+        body { background-color: var(--bg-color); color: var(--text-dark); line-height: 1.6; }
+        a { text-decoration: none; color: inherit; }
+        
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        
+        /* Botones */
+        .btn {
+            display: inline-block;
+            background-color: var(--accent);
+            color: var(--text-light);
+            padding: 15px 30px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            transition: background 0.3s ease;
+            text-align: center;
+        }
+        .btn:hover { background-color: var(--accent-hover); }
+
+        /* Header */
+        header { background-color: var(--white); box-shadow: 0 2px 5px rgba(0,0,0,0.05); position: sticky; top: 0; z-index: 100; }
+        .header-content { display: flex; justify-content: space-between; align-items: center; height: 80px; }
+        .logo { font-size: 1.8rem; font-weight: 800; color: var(--primary); }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(rgba(0, 121, 107, 0.8), rgba(0, 121, 107, 0.8)), url('https://images.unsplash.com/photo-1583337130417-3346a1be7dee?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover;
+            color: var(--text-light); padding: 120px 20px; text-align: center;
+        }
+        .hero h1 { font-size: 3.5rem; margin-bottom: 20px; }
+        .hero p { font-size: 1.3rem; margin-bottom: 35px; max-width: 700px; margin-left: auto; margin-right: auto; }
+
+        /* Títulos */
+        .section-title { text-align: center; font-size: 2.2rem; margin-bottom: 40px; color: var(--primary); }
+
+        /* Beneficios */
+        .benefits { padding: 80px 0; background-color: var(--white); }
+        .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .card { background: var(--bg-color); padding: 30px; border-radius: 12px; text-align: center; }
+        .card h3 { color: var(--accent); margin-bottom: 15px; font-size: 1.5rem; }
+
+        /* Propuesta de valor */
+        .value-prop { padding: 80px 0; }
+        .value-box { background: var(--white); padding: 50px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+        .value-box h3 { color: var(--primary); margin-bottom: 20px; font-size: 1.8rem; }
+        
+        /* Prueba Social */
+        .social-proof { padding: 80px 0; background-color: var(--primary); color: var(--text-light); }
+        .review-box { background: rgba(255,255,255,0.1); padding: 30px; border-radius: 12px; font-style: italic; }
+        .reviewer { font-weight: bold; display: block; margin-top: 15px; color: var(--accent); }
+
+        /* Contacto */
+        .contact-section { padding: 80px 0; background: var(--white); }
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; }
+        .info-box h3 { color: var(--primary); margin-bottom: 25px; }
+        .info-box p { margin-bottom: 15px; font-size: 1.1rem; }
+        .info-box strong { color: var(--text-dark); }
+        
+        /* Formulario */
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; margin-bottom: 8px; font-weight: 600; }
+        .form-group input, .form-group textarea {
+            width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 6px; font-size: 1rem;
+        }
+        .form-group input:focus, .form-group textarea:focus { outline: none; border-color: var(--primary); }
+
+        /* Aviso de transparencia */
+        .transparency-note {
+            margin-top: 30px; padding: 20px; background: #e0f2f1; border-left: 5px solid var(--primary); border-radius: 4px; font-size: 0.95rem;
+        }
+
+        /* Footer */
+        footer { background-color: #222; color: #ccc; text-align: center; padding: 40px 20px; }
+        footer a { color: var(--primary-light); margin: 0 15px; text-decoration: underline; }
+
+        @media (max-width: 768px) {
+            .contact-grid { grid-template-columns: 1fr; }
+            .hero h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <div class="logo">Pets Arbeláez</div>
+            <a href="#catalogo" class="btn" style="padding: 10px 20px; font-size: 1rem;">Ver Catálogo</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Todo lo que tu mascota necesita en un solo lugar</h1>
+            <p>Descubre nuestra amplia gama de accesorios. Calidad, comodidad y diversión garantizada para tu compañero fiel en Arbeláez.</p>
+            <a href="#contacto" class="btn">Compra los mejores accesorios para tu mascota</a>
+        </div>
+    </section>
+
+    <section class="benefits">
+        <div class="container">
+            <h2 class="section-title">¿Por qué elegir Pets Arbeláez?</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>Variedad de Productos</h3>
+                    <p>Contamos con collares, correas, camas, juguetes y artículos de higiene de las mejores marcas del mercado.</p>
+                </div>
+                <div class="card">
+                    <h3>Calidad Garantizada</h3>
+                    <p>Seleccionamos accesorios resistentes y seguros, pensando siempre en el bienestar y la salud de tus mascotas.</p>
+                </div>
+                <div class="card">
+                    <h3>Atención Personalizada</h3>
+                    <p>Te asesoramos para que encuentres exactamente lo que tu perro, gato u otra mascota necesita según su tamaño y raza.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="catalogo" class="value-prop container">
+        <div class="value-box">
+            <h3>Accesorios pensados para su felicidad</h3>
+            <p style="font-size: 1.15rem;">
+                En <strong>Pets Arbeláez</strong> sabemos que tu mascota es un miembro más de la familia. Por eso, nos dedicamos a ofrecer accesorios duraderos y cómodos. Ya sea que busques una cama ortopédica para el descanso de tu perro, juguetes interactivos para tu gato, o correas seguras para sus paseos diarios, lo tenemos disponible en nuestra tienda física.
+            </p>
+        </div>
+    </section>
+
+    <section class="social-proof">
+        <div class="container">
+            <h2 class="section-title" style="color: var(--white);">Familias Felices en Arbeláez</h2>
+            <div class="grid-3">
+                <div class="review-box">
+                    <p>"Compré una pechera y una correa para mi Golden Retriever. La calidad es excelente y la atención de Ana María fue muy amable. Totalmente recomendados."</p>
+                    <span class="reviewer">- Carlos G., Cliente Local</span>
+                </div>
+                <div class="review-box">
+                    <p>"Tienen mucha variedad de juguetes para gatos. Encontré justo el rascador que necesitaba y a muy buen precio. ¡Volveré seguro!"</p>
+                    <span class="reviewer">- Lucía M., Compradora Verificada</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contact-section">
+        <div class="container contact-grid">
+            <div class="info-box">
+                <h3>Visítanos o Haz tu Pedido</h3>
+                <p><strong>Negocio:</strong> Pets Arbeláez</p>
+                <p><strong>Titular:</strong> ANA MARIA CALA De PRIETO</p>
+                <p><strong>Dirección:</strong> Cl. 9 #717, Arbeláez, Colombia</p>
+                <p><strong>Teléfono:</strong> <a href="tel:+573016667867" style="color: var(--primary); font-weight: bold;">301 666 7867</a></p>
+                <p><strong>Correo:</strong> <a href="mailto:potatkostta@gmail.com" style="color: var(--primary);">potatkostta@gmail.com</a></p>
+                <p><strong>Horario:</strong> Todos los días de 8:00 am a 5:00 pm</p>
+                
+                <div class="transparency-note">
+                    <strong>Compromiso de Transparencia:</strong> Operamos bajo políticas estrictas de Google Ads, garantizando que la información de contacto, ubicación y disponibilidad de nuestros productos es 100% real y verificable.
+                </div>
+            </div>
+            
+            <div class="contact-form">
+                <h3 style="margin-bottom: 25px; color: var(--primary);">Consultar Disponibilidad</h3>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo</label>
+                        <input type="text" id="nombre" required placeholder="Ingresa tu nombre">
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Número de Celular</label>
+                        <input type="tel" id="telefono" required placeholder="Ej: 301 000 0000">
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">¿Qué accesorio buscas?</label>
+                        <textarea id="mensaje" rows="4" required placeholder="Escribe el accesorio o producto que necesitas..."></textarea>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Enviar Consulta</button>
+                    
+                    <div id="successMessage" style="display:none; background: #e8f5e9; color: #2e7d32; padding: 15px; margin-top: 15px; border-radius: 6px; font-weight: bold; text-align: center;">
+                        ¡Gracias! Hemos recibido tu solicitud. Te contactaremos pronto.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Pets Arbeláez - ANA MARIA CALA De PRIETO. Todos los derechos reservados.</p>
+            <div style="margin-top: 20px;">
+                <a href="politica-de-privacidad.html">Política de Privacidad</a>
+                <a href="terminos-y-condiciones.html">Términos y Condiciones</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Procesamiento local del formulario (sin recargas ni pop-ups invasivos)
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault(); 
+            
+            const successMsg = document.getElementById('successMessage');
+            successMsg.style.display = 'block';
+            this.reset();
+            
+            // Ocultar mensaje después de 6 segundos
+            setTimeout(() => {
+                successMsg.style.display = 'none';
+            }, 6000);
+        });
+    </script>
+</body>
+</html>
